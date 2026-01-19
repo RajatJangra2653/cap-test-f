@@ -1,0 +1,10 @@
+pyautogen~=0.2.0
+python-dotenv
+azure-search-documents
+fastapi
+pandas
+uvicorn
+streamlit
+openai
+requests
+agent-framework --pre
